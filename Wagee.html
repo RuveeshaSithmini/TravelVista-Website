@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maldives Famous Places</title>
+   <link rel="icon" type="image/png" href="icon.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    .btn-pill { border-radius: 50px; }
+    .btn-square { border-radius: 0; }
+    .bg-custom-header { background-color: #b9cde6; }
+    .text-custom-header { color: #1d5397; }
+    .highlight { background-color: #446287; color: white; }
+    .custom-card { margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="sandu.html">TravelVista</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="Ruvee.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="sandu.html">Sri Lanka</a></li>
+        <li class="nav-item"><a class="nav-link" href="Egypt.html">Egypt</a></li>
+        <li class="nav-item"><a class="nav-link" href="Australia.html">Australia</a></li>
+        <li class="nav-item"><a class="nav-link" href="Wagee.html">Maldives</a></li>
+          <li class="nav-item"><a class="nav-link" href="paris.html">paris</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<header class="bg-custom-header text-custom-header text-center py-5">
+  <h1 id="main-title">Maldives Famous Places</h1>
+  <p>"Explore the Maldives, a paradise of clear waters and white sands."</p>
+  <button id="changeTitle" class="btn btn-primary">Change Title</button>
+</header>
+
+<!-- About Section -->
+<div class="container mt-5">
+  <section>
+    <h2 class="text-center mb-4">About Maldives</h2>
+    <p>Maldives, officially the Republic of Maldives, and historically known as the Maldive Islands, is an archipelagic country in South Asia, located in the eastern Arabian Sea, within the northern Indian Ocean. The Maldives is southwest of Sri Lanka and India, about 750 kilometres from the Asian continent's mainland.</p>
+  </section>
+
+  <!-- Famous Places -->
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card custom-card">
+        <img src="male city.jpg" class="card-img-top" alt="Malé City">
+        <div class="card-body">
+          <h5 class="card-title">Malé City</h5>
+          <p class="card-text">Capital city with vibrant culture, mosques, and bustling markets.</p>
+          <a href="#" class="btn btn-danger btn-pill toggle-info">Explore Malé</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card custom-card">
+        <img src="Vaadhoo Island.jpg" class="card-img-top" alt="Vaadhoo Island">
+        <div class="card-body">
+          <h5 class="card-title">Vaadhoo Island</h5>
+          <p class="card-text">Famous for glowing bioluminescent beaches caused by phytoplankton.</p>
+          <a href="#" class="btn btn-warning btn-square highlight-text">Visit Vaadhoo</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card custom-card">
+        <img src="Banana Reef.jpg" class="card-img-top" alt="Banana Reef">
+        <div class="card-body">
+          <h5 class="card-title">Banana Reef</h5>
+          <p class="card-text">Top diving site with colorful reefs and marine life.</p>
+          <a href="#" class="btn btn-info btn-lg fade-toggle">Discover Banana Reef</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Three Small Info Tables -->
+  <div class="row">
+    <div class="col-md-4">
+      <table class="table table-bordered table-striped table-sm text-center">
+        <thead class="table-primary">
+          <tr><th colspan="2">Malé City</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Known For</td><td>Capital, Culture</td></tr>
+          <tr><td>Population</td><td>~150,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="col-md-4">
+      <table class="table table-bordered table-hover table-sm text-center">
+        <thead class="table-warning">
+          <tr><th colspan="2">Vaadhoo Island</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Speciality</td><td>Glowing Beaches</td></tr>
+          <tr><td>Best Time</td><td>July - October</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="col-md-4">
+      <table class="table table-bordered table-success table-sm text-center">
+        <thead class="table-success">
+          <tr><th colspan="2">Banana Reef</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Location</td><td>North Malé Atoll</td></tr>
+          <tr><td>Activities</td><td>Diving, Snorkeling</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Add New Place Section -->
+  <div class="mt-5">
+    <h2>Add a New Place</h2>
+    <input type="text" id="name" placeholder="Place Name" class="form-control mb-2">
+    <input type="text" id="location" placeholder="Location" class="form-control mb-2">
+    <input type="text" id="known_for" placeholder="Known For" class="form-control mb-2">
+    <input type="text" id="special" placeholder="Special" class="form-control mb-2">
+    <input type="text" id="best_time" placeholder="Best Time" class="form-control mb-2">
+
+    <label class="mt-2">Image URL (optional):</label>
+    <input type="text" id="image_url" placeholder="Paste image URL" class="form-control mb-2">
+
+    <label class="mt-2">Or Choose an Image:</label>
+    <input type="file" id="image_file" accept="image/*" class="form-control mb-3">
+
+    <button id="addPlaceBtn" class="btn btn-success">Add Place</button>
+
+    <div id="placesList" class="row mt-4"></div>
+  </div>
+
+</div>
+
+<!-- Scripts -->
+<script>
+$(document).ready(function() {
+  // Toggle Card Info
+  $(".toggle-info").click(function() {
+    $(this).closest(".card").find(".card-text").toggle();
+  });
+
+  // Change Title
+  $("#changeTitle").click(function() {
+    $("#main-title").text("Discover Maldives");
+  });
+
+  // Highlight on Click
+  $(".highlight-text").click(function() {
+    $(this).attr("style", "background-color: blue; color: white;");
+  });
+
+  // Hover Color Change
+  $(".fade-toggle").hover(function() {
+    $(this).css("background-color", "#34a853");
+  }, function() {
+    $(this).css("background-color", "#f3701e");
+  });
+
+  // Fade Toggle Card
+  $(".fade-toggle").click(function() {
+    $(this).closest(".card").fadeToggle();
+  });
+
+  // Double-click to Highlight Title
+  $(".card-title").dblclick(function() {
+    $(this).toggleClass("highlight");
+  });
+
+  // Add New Place
+  $("#addPlaceBtn").click(function() {
+    const name = $("#name").val();
+    const location = $("#location").val();
+    const knownFor = $("#known_for").val();
+    const special = $("#special").val();
+    const bestTime = $("#best_time").val();
+    const imageUrl = $("#image_url").val();
+    const imageFile = $("#image_file")[0].files[0];
+
+    if (!name || !location || !knownFor) {
+      alert("Please fill at least Name, Location, and Known For fields.");
+      return;
+    }
+
+    if (imageFile) {
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        createCard(e.target.result);
+      };
+      reader.readAsDataURL(imageFile);
+    } else if (imageUrl) {
+      createCard(imageUrl);
+    } else {
+      alert("Please provide either an image URL or upload a file.");
+    }
+
+    function createCard(imageSrc) {
+      const newPlace = `
+        <div class="col-md-4 mb-4">
+          <div class="card custom-card">
+            <img src="${imageSrc}" class="card-img-top" alt="${name}">
+            <div class="card-body">
+              <h5 class="card-title">${name}</h5>
+              <p class="card-text">Location: ${location}</p>
+              <p class="card-text">Known For: ${knownFor}</p>
+              <p class="card-text">Special: ${special}</p>
+              <p class="card-text">Best Time: ${bestTime}</p>
+            </div>
+          </div>
+        </div>`;
+      $("#placesList").append(newPlace);
+    }
+  });
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

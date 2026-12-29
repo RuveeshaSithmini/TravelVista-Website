@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelVista</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    /* Enhanced Button Styles */
+    .btn-pill {
+      border-radius: 200px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .btn-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+    
+    .btn-square {
+      border-radius: 0;
+      background-color: #FFA500;
+      transition: all 0.3s ease;
+    }
+    
+    /* Enhanced Header */
+    .bg-custom-header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .bg-custom-header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20"><defs><radialGradient id="a" cx="50%" cy="40%"><stop offset="0%" stop-color="%23ffffff" stop-opacity="0.1"/><stop offset="100%" stop-color="%23ffffff" stop-opacity="0"/></radialGradient></defs><rect width="100" height="20" fill="url(%23a)"/></svg>');
+      opacity: 0.3;
+    }
+    
+    .text-custom-header {
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      position: relative;
+      z-index: 1;
+    }
+    
+    .table-custom {
+      margin-top: 30px;
+    }
+
+    /* Enhanced Navigation */
+    .navbar {
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    
+    
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    
+    .nav-link {
+      transition: all 0.3s ease;
+      position: relative;
+    }
+    
+    .nav-link:hover {
+      color: #ffc107 !important;
+      transform: translateY(-2px);
+    }
+    
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 30px;
+      height: 3px;
+      background: #ffc107;
+      border-radius: 2px;
+    }
+
+    /* Hero Section  */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: 15px;
+      margin: 20px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    }
+    
+    .hero img {
+      width: 100%;
+      height: 600px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    
+    .hero:hover img {
+      transform: scale(1.05);
+    }
+    
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(45deg, rgba(0,0,0,0.4), rgba(0,0,0,0.1));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .hero-text {
+      color: white;
+      font-size: 3rem;
+      font-weight: 700;
+      text-align: center;
+      padding: 2rem;
+      background: rgba(0,0,0,0.3);
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      animation: fadeInUp 1s ease;
+    }
+
+    /* Card Enhancements */
+    .card {
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      height: 100%;
+    }
+    
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+    
+    .card-img-top {
+      height: 250px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    
+    .card:hover .card-img-top {
+      transform: scale(1.1);
+    }
+    
+    .card-body {
+      padding: 1.5rem;
+      background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    }
+
+    /* Table Enhancements */
+    .table {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    .table-dark {
+      background: linear-gradient(135deg, #343a40 0%, #495057 100%);
+    }
+    
+    .table tbody tr:hover {
+      background-color: rgba(0,123,255,0.1);
+      transform: scale(1.02);
+      transition: all 0.2s ease;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    
+    .animate-pulse {
+      animation: pulse 2s infinite;
+    }
+    
+    /* Logo Enhancement */
+    .logo-container {
+      position: relative;
+      display: inline-block;
+    }
+    
+    .logo-container img {
+      transition: all 0.3s ease;
+      filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+    }
+    
+    .logo-container:hover img {
+      transform: rotate(5deg) scale(1.1);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .hero-text { 
+        font-size: 2rem; 
+        padding: 1rem;
+      }
+      .hero img {
+        height: 400px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .hero-text { 
+        font-size: 1.5rem; 
+        padding: 0.8rem;
+      }
+      .hero img {
+        height: 300px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+ 
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="sandu.html">TravelVista</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="Ruvee.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="sandu.html">Sri Lanka</a></li>
+        <li class="nav-item"><a class="nav-link" href="Egypt.html">Egypt</a></li>
+        <li class="nav-item"><a class="nav-link" href="Australia.html">Australia</a></li>
+        <li class="nav-item"><a class="nav-link" href="Wagee.html">Maldives</a></li>
+          <li class="nav-item"><a class="nav-link" href="paris.html">paris</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  
+  <header class="bg-custom-header text-custom-header text-center py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <h1 class="display-4 mb-3 animate-pulse">Welcome to TravelVista</h1>
+          <p class="lead">Embark on thrilling adventures across the world and discover breathtaking destinations</p>
+        </div>
+        <div class="col-md-4">
+          <div class="logo-container">
+            <img src="icon-remove.png" width="150" height="150" alt="TravelVista Logo" class="img-fluid">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+ 
+  <section class="hero text-center">
+    <img src="background.jpg" alt="Travel Background">
+    <div class="hero-overlay">
+      <div class="hero-text">
+        Discover Amazing Destinations
+        <div style="font-size: 1.2rem; margin-top: 1rem; font-weight: 400;">
+          Your journey to extraordinary places starts here
+        </div>
+      </div>
+    </div>
+  </section>
+   <section class="pages container mt-5">
+        <div class="row text-center">
+            <div class="col-md-4 ">
+                <div class="card mb-4 mb-md-4" >
+                    <img src="sri-lankaa.jpg" class="card-img-top circle-img" alt="Adventure">
+                    <div class="card-body">
+                        <p class="card-text">Experience the breathtaking beauty of Sri Lanka, 
+                            from golden beaches to lush tea plantations and ancient temples.</p>
+                        <a href="Sandu.html"><button class="btn btn-warning  me-2 rounded-pill">Explore Sri Lanka</button></a>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-4 mb-md-4">
+                    <img src="maladive.jpeg" class="card-img-top rounded-img" alt="City Life">
+                    <div class="card-body">
+                        <p class="card-text">Escape to the Maldives, a paradise of crystal-clear 
+                            waters, overwater bungalows, and vibrant marine life.</p>
+                            <a href="wagee.html"><button class="btn btn-warning me-2 rounded-2 ">Explore Maldives</button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-4 mb-md-4">
+                    <img src="paris.avif" class="card-img-top" alt="Beaches">
+                    <div class="card-body">
+                        <p class="card-text">Step back in time and explore Egypt's timeless 
+                            wonders, from the majestic pyramids to the enchanting 
+                            Nile River</p>
+                            <a href="rashmi.html"><button class="btn btn-warning rounded-3" style="border-radius: 10px;">Explore Paris</button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-4 mb-md-4">
+                    <img src="Egypt.jpg" class="card-img-top" alt="Beaches">
+                    <div class="card-body">
+                        <p class="card-text">Discover the romance of Paris, 
+                            the city of lights, where iconic landmarks, exquisite cuisine, 
+                            and art await.</p>
+                        <a href="aloka.html"><button class="btn btn-warning rounded-3" style="border-radius: 10px;">Explore Egypt</button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-4 mb-md-4">
+                    <img src="Austrailia.jpg" class="card-img-top" alt="Beaches">
+                    <div class="card-body">
+                        <p class="card-text">Australia, officially the Commonwealth of Australia, is a country comprising the mainland of the Australian continent, the island of Tasmania and numerous smaller islands</p>
+                        <a href="sheini.html"><button class="btn btn-warning rounded-3" style="border-radius: 10px;">Explore Australia</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="tables container mt-5">
+        <div class="row">
+            <div class="col-sm-auto col-md-8 col-lg-4">
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead class="table-dark">
+                            <h3>Adventure & Nature</h3>
+                            <tr>
+                                <th>Country</th>
+                                <th>Best Time to Visit</th>
+                                <th>Popular Activities</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Sri Lanka</td>
+                                <td>December - March</td>
+                                <td>Hiking, Safari, Surfing</td>
+                            </tr>
+                            <tr>
+                                <td>Maldives</td>
+                                <td>November - April</td>
+                                <td>Snorkeling, Diving, Island Hopping</td>
+                            </tr>
+                            <tr>
+                                <td>Paris</td>
+                                <td>April - June, September - October</td>
+                                <td>River Cruises, Walking Tours, Sightseeing</td>
+                            </tr>
+                            <tr>
+                                <td>Egypt</td>
+                                <td>October - April</td>
+                                <td>Desert Safari, Nile Cruises, Pyramids Exploration</td>
+                            </tr>
+                            <tr>
+                                <td>Australia</td>
+                                <td>March - May, September - November</td>
+                                <td>Great Barrier Reef Diving, Outback Safari, Hiking in Blue Mountains</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="col-sm-auto col-md-8 col-lg-4">
+                <div class="table-responsive">
+                    <table class="table table-striped">
+                        <thead class="table-dark">
+                            <h3>City & Culture</h3>
+                            <th>Country	</th>
+                            <th>Famous Landmark</th>
+                            <th>Best Experience</th>
+
+                    </thead>
+                        <tbody>
+                            <tr>
+                                <td>Sri Lanka</th>
+                                <td>Sigiriya Rock Fortress</td>
+                                <td>Exploring Ancient Ruins</td>
+                            </tr>
+                            <tr>
+                                <td>Maldives</td>
+                                <td>Male’ City</td>
+                                <td>Local Island Cultural Tours</td>
+                            </tr>
+                            <tr>
+                                <td>Paris</td>
+                                <td>Eiffel Tower</td>
+                                <td>Wine & Dine at a Parisian Café</td>
+                            </tr>
+                            <tr>
+                                <td>Egypt</td>
+                                <td>The Great Pyramids</td>
+                                <td>Visiting the Sphinx & Museums</td>
+                            </tr>
+                            <tr>
+                                <td>Australia</td>
+                                <td>Sydney Opera House</td>
+                                <td>Exploring Sydney Harbour & Attending Live Performances</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="col-sm-auto col-md-12 col-lg-4">
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead class="table-dark">
+                            <h3>Beaches & Relaxation</h3>
+                            <tr>
+                                <th>Country</th>
+                                <th>Best Beach</th>
+                                <th>Top Activity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Sri Lanka</th>
+                                <th>Unawatuna Beach</th>
+                                <th>Surfing & Turtle Watching</th>
+                            </tr>
+                            <tr>
+                                <th>Maldives</th>
+                                <th>Vaadhoo Beach</th>
+                                <th>Bioluminescent Night Beach Walk</th>
+                            </tr>
+                            <tr>
+                                <th>Paris</th>
+                                <th>Paris Plages (Seine Beach)</th>
+                                <th>Relaxing by the River Seine</th>
+                            </tr>
+                            <tr>
+                                <th>Egypt</th>
+                                <th>Sharm El-Sheikh Beach</th>
+                                <th>Snorkeling & Scuba Diving</th>
+                            </tr>
+                            <tr>
+                                <th>Australia</th>
+                                <th>Bondi Beach, Sydney</th>
+                                <th>Surfing & Beachfront Dining</th>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- input area -->
+    <section class="container mt-5">
+        <h2 class="text-center">Add Your Travel Records</h2>
+
+        <div class="mb-4">
+            <button id="loadAll" class="btn" style="background-color: #f5c9a3; color: #4b607f;">Load All Travel
+                Records</button>
+            <div id="allRecords" class="mt-3"></div>
+        </div>
+
+        <div class="mb-4">
+            <input type="number" id="recordId" class="form-control mb-2" placeholder="Enter Record ID to Load">
+            <button id="loadOne" class="btn" style="background-color: #f5c9a3; color: #4b607f;">Load Specific
+                Record</button>
+            <div id="oneRecord" class="mt-3"></div>
+        </div>
+
+        <div class="mb-4">
+            <h5>Add New Travel Record</h5>
+            <input type="text" id="countryName" class="form-control mb-2" placeholder="Name of the Country">
+            <input type="text" id="description" class="form-control mb-2" placeholder="Description">
+            <input type="text" id="feedback" class="form-control mb-2" placeholder="Overall Feedback">
+            <input type="number" id="cost" class="form-control mb-2" placeholder="Cost">
+            <input type="file" id="picture" class="form-control mb-2" accept="image/*">
+            <button id="addRecord" class="btn" style="background-color: #ffa07a; color: white;">Add New Record</button>
+        </div>
+
+    </section>
+
+    <script>
+
+    // Load all records
+        $("#loadAll").click(function () {
+            $.ajax({
+                url: 'getRecords.php',
+                method: 'GET',
+                success: function (data) {
+                    const records = JSON.parse(data);
+                    let output = '<div class="row">'; // Start Bootstrap row
+
+                    records.forEach(r => {
+                        output += `
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="${r.picture}" class="card-img-top" alt="${r.country}" style="height:200px; object-fit:cover;"> <!-- SHOW PICTURE -->
+                        <div class="card-body">
+                            <h5 class="card-title">${r.country}</h5>
+                            <p class="card-text"><strong>Description:</strong> ${r.description}</p>
+                            <p class="card-text"><strong>Feedback:</strong> ${r.feedback}</p>
+                            <p class="card-text"><strong>Cost:</strong> $${r.cost}</p>
+                        </div>
+                    </div>
+                </div>
+                `;
+                    });
+
+                    output += '</div>'; // End Bootstrap row
+                    $("#allRecords").html(output);
+                }
+            });
+        });
+
+
+        // Load one record by ID
+        $("#loadOne").click(function () {
+            const id = $("#recordId").val();
+            $.ajax({
+                url: 'getRecords.php?id=' + id,
+                method: 'GET',
+                success: function (data) {
+                    const r = JSON.parse(data);
+
+                    if (r.country !== undefined) {
+                        const output = `
+                <div class="card h-100 shadow-sm" style="max-width: 500px; margin: 0 auto;">
+                    <img src="${r.picture}" class="card-img-top" alt="${r.country}" style="width: 100%; height: auto; object-fit: contain;"> <!-- ✅ CLEAN IMAGE -->
+                    <div class="card-body">
+                        <h5 class="card-title">${r.country}</h5>
+                        <p class="card-text"><strong>Description:</strong> ${r.description}</p>
+                        <p class="card-text"><strong>Feedback:</strong> ${r.feedback}</p>
+                        <p class="card-text"><strong>Cost:</strong> $${r.cost}</p>
+                    </div>
+                </div>
+                `;
+                        $("#oneRecord").html(output);
+                    } else {
+                        $("#oneRecord").html('<div class="alert alert-danger">Record not found</div>');
+                    }
+                }
+            });
+        });
+
+
+
+        // Add a new record
+        $("#addRecord").click(function () {
+            // Step 1: Get existing records to find max ID
+            $.ajax({
+                url: 'getRecords.php',
+                method: 'GET',
+                success: function (data) {
+                    const records = JSON.parse(data);
+
+                    let maxId = 0;
+                    records.forEach(r => {
+                        if (r.id > maxId) {
+                            maxId = r.id;
+                        }
+                    });
+
+                    // Step 2: Prepare FormData
+                    var formData = new FormData();
+                    formData.append('id', maxId + 1);
+                    formData.append('country', $("#countryName").val());
+                    formData.append('description', $("#description").val());
+                    formData.append('feedback', $("#feedback").val());
+                    formData.append('cost', $("#cost").val());
+                    formData.append('picture', $('#picture')[0].files[0]); // Add file itself
+
+                    // Step 3: Send with AJAX
+                    $.ajax({
+                        url: 'addRecord.php',
+                        type: 'POST',
+                        data: formData,
+                        contentType: false,
+                        processData: false,
+                        success: function (response) {
+                            const message = JSON.parse(response).message;
+
+                            // Create a nice Bootstrap alert dynamically
+                            $("#addRecord").after(`
+        <div class="alert alert-success mt-3" id="successMessage">
+            ${message}
+        </div>
+    `);
+
+                            // Remove the alert automatically after 3 seconds
+                            setTimeout(function () {
+                                $("#successMessage").fadeOut('slow', function () {
+                                    $(this).remove();
+                                });
+                            }, 3000);
+
+                            // 👉 Clear all the input fields
+                            $("#countryName").val('');
+                            $("#description").val('');
+                            $("#feedback").val('');
+                            $("#cost").val('');
+                            $("#picture").val('');
+                        }
+
+                    });
+                }
+            });
+        }); 
+        
+        
+        
+        $("#addRecord").click(function () {
+            // Step 1: GET all existing records to find max ID
+            $.ajax({
+                url: 'getRecords.php',
+                method: 'GET',
+                success: function (data) {
+                    const records = JSON.parse(data);
+
+                    let maxId = 0;
+                    records.forEach(r => {
+                        if (r.id > maxId) {
+                            maxId = r.id;
+                        }
+                    });
+
+                    // Step 2: Prepare FormData for uploading text + file
+                    var formData = new FormData();
+                    formData.append('id', maxId + 1);
+                    formData.append('country', $("#countryName").val());
+                    formData.append('description', $("#description").val());
+                    formData.append('feedback', $("#feedback").val());
+                    formData.append('cost', $("#cost").val());
+                    formData.append('picture', $('#picture')[0].files[0]); // Upload file
+
+                    // Step 3: Send POST request to addRecord.php
+                    $.ajax({
+                        url: 'addRecord.php',
+                        type: 'POST',
+                        data: formData,
+                        contentType: false,
+                        processData: false,
+                        success: function (response) {
+                            const message = JSON.parse(response).message;
+
+                            // Step 4: Remove previous success message if exists
+                            $("#successMessage").remove();
+
+                            // Step 5: Create a new beautiful success alert
+                            $("#addRecord").after(`
+                        <div id="successMessage" style="
+                            background-color: #f5c9a3;
+                            color: #4b607f;
+                            padding: 15px;
+                            margin-top: 20px;
+                            border: 2px solid #ffa07a;
+                            border-radius: 10px;
+                            font-weight: bold;
+                            text-align: center;
+                            display: none;
+                            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+                        ">
+                            ${message}
+                        </div>
+                    `);
+
+                            // Step 6: Smooth fade in the success message
+                            $("#successMessage").fadeIn('slow');
+
+                            // Step 7: Automatically fade out after 3 seconds
+                            setTimeout(function () {
+                                $("#successMessage").fadeOut('slow', function () {
+                                    $(this).remove();
+                                });
+                            }, 3000);
+
+                            // Step 8: Clear all input fields after success
+                            $("#countryName").val('');
+                            $("#description").val('');
+                            $("#feedback").val('');
+                            $("#cost").val('');
+                            $("#picture").val('');
+                        }
+                    });
+                }
+            });
+        });
+
+    </script>
+    
+    <!--  Footer -->
+    <footer class="bg-dark text-light mt-5 py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <h5 class="text-warning">TravelVista</h5>
+            <p>Your gateway to extraordinary adventures around the world. Discover, explore, and create unforgettable memories.</p>
+            <div class="social-links">
+              <a href="#" class="text-light me-3"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="text-light"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="col-md-2 mb-4">
+            <h6 class="text-warning">Destinations</h6>
+            <ul class="list-unstyled">
+              <li><a href="Sandu.html" class="text-light text-decoration-none">Sri Lanka</a></li>
+              <li><a href="wagee.html" class="text-light text-decoration-none">Maldives</a></li>
+              <li><a href="rashmi.html" class="text-light text-decoration-none">Paris</a></li>
+              <li><a href="aloka.html" class="text-light text-decoration-none">Egypt</a></li>
+              <li><a href="sheini.html" class="text-light text-decoration-none">Australia</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-4">
+            <h6 class="text-warning">Quick Links</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-light text-decoration-none">About Us</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Travel Guides</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Blog</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-4">
+            <h6 class="text-warning">Contact Info</h6>
+            <p class="mb-1"><i class="fas fa-envelope me-2"></i>info@travelvista.com</p>
+            <p class="mb-1"><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+            <p><i class="fas fa-map-marker-alt me-2"></i>123 Travel Street, Adventure City</p>
+          </div>
+        </div>
+        <hr class="my-4">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="mb-0">&copy; 2024 TravelVista. All rights reserved.</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+            <a href="#" class="text-light text-decoration-none">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+  <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+
+    <!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+$(document).ready(function() {
+  
+  /* 1. DOM Traversal Examples */
+
+  // Example 1: Change the first paragraph text color in cards
+  $(".card p:first").css("color", "#007bff");
+
+  // Example 2: Add background color to the last table
+  $("section.tables table:last").css("background-color", "#f0f8ff");
+
+  // Example 3: Highlight every even navigation link
+  $(".navbar-nav li:even a").css("color", "#ffc107");
+
+  /* 2. DOM Modification Examples*/
+
+  // Example 1: Append a new destination dynamically
+  $(".pages .row").append(`
+    <div class="col-md-4">
+      <div class="card mb-4">
+        <img src="japan.jpg" class="card-img-top" alt="Japan">
+        <div class="card-body">
+          <p class="card-text">Experience Japan's culture, temples, and advanced technology.</p>
+          <button class="btn btn-warning rounded-3">Explore Japan</button>
+        </div>
+      </div>
+    </div>
+  `);
+
+  // Example 2: Prepend text to the hero section
+  $(".hero-text").prepend("<h4 style='color: #ffeb3b;'>🌎 Your Next Adventure Awaits!</h4>");
+
+  // Example 3: Remove an element after delay (simulate content update)
+  setTimeout(function() {
+    $(".pages .card:last").fadeOut(1000, function() {
+      $(this).remove();
+    });
+  }, 8000);
+
+
+
+  /* 
+     3. DOM Attribute Modification Examples
+ */
+// Example 1: Update button link and text dynamically
+$(".card a button").first().attr("onclick", "window.location.href='Sandu.html'").text("Visit Sri Lanka Now!");
+
+// Example 2: Highlight a card when hovered
+$(".card").hover(
+  function() { $(this).addClass("border border-warning shadow-lg"); },
+  function() { $(this).removeClass("border border-warning shadow-lg"); }
+);
+
+
+
+// Example 3: Add glow effect on hover
+$(".btn-warning").hover(
+  function() { $(this).addClass("shadow-lg border border-light"); },
+  function() { $(this).removeClass("shadow-lg border border-light"); }
+);
+
+
+
+  /* 
+     4. CSS Manipulation Examples
+   */
+
+ // Example 1: Change table heading color
+  $(".table-dark th").css("color", "#ffc107");
+
+
+  //Example 2: highlights a table row when you hover over it
+    $("table tbody tr").hover(
+    function() {
+      $(this).css("background-color", "#ffe082");
+    },
+    function() {
+      $(this).css("background-color", "");
+    }
+  );
+
+  //
+
+  $(window).on("scroll", function() {
+  if ($(this).scrollTop() > 50) {
+    $(".navbar").css("background-color", "#343a40");
+  } else {
+    $(".navbar").css("background-color", "transparent");
+  }
+});
+
+
+
+  /* 
+     5. JavaScript Effects Examples
+  */
+
+  // Example 1: Fade in the hero text on page load(When the page loads, your hero text (“Discover Amazing Destinations”) will fade in slowly)
+  $(".hero-text").hide().fadeIn(2000);
+
+    // Example 2: Slide toggle footer on double-click(When double click on footer it hides)
+  $("footer").dblclick(function() {
+  $(this).slideToggle(1000);
+  });
+
+    // Example 3: show/hide tables with a slide effect
+  $(".tables").before("<button id='toggleTables' class='btn btn-dark m-3'>Show/Hide Tables</button>");
+  $("#toggleTables").click(function() {
+  $(".tables").slideToggle(800);
+  });
+
+
+
+  /* 
+     6. HTML Events Examples
+ */  
+
+  // Example 1: Hover to enlarge card
+  $(".card").hover(
+    function() { $(this).css("transform", "scale(1.05)"); },
+    function() { $(this).css("transform", "scale(1)"); }
+  );
+
+  // Example 2: Change table row background color when hovering
+  $("table tbody tr").hover(
+  function() {  // Mouse enters row
+    $(this).css("background-color", "#ffe066"); // Light yellow highlight
+  },
+  function() {  // Mouse leaves row
+    $(this).css("background-color", ""); // Revert to default
+  }
+);
+
+// Example 3: Search bar
+  $("body").prepend('<input type="text" id="searchBox" placeholder="Search destinations..." class="form-control w-25 m-3">');
+  $("#searchBox").keypress(function() {
+    $(this).css("background-color", "#fff3cd");
+  });
+
+});
+
+
+</script>
+
+
+</script>
+</body>
+</html>

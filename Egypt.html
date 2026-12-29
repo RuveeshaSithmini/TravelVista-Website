@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripTales | Egypt Famous Places</title>
+   <link rel="icon" type="image/png" href="icon.png">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* === General Styles === */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fafafa;
+    }
+   /* === Navbar === */
+    .navbar {
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .nav-link {
+      transition: all 0.3s ease;
+    }
+    .nav-link:hover {
+      color: #ffc107 !important;
+      transform: translateY(-2px);
+    }
+    /* === Header === */
+    .bg-custom-header {
+      background: linear-gradient(135deg, #d4a574 0%, #412008 100%);
+      color: white;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+      padding: 70px 20px;
+    }
+    /* === Buttons === */
+    .btn-pill {
+      border-radius: 50px;
+      transition: all 0.3s ease;
+    }
+    .btn-pill:hover {
+      transform: translateY(-3px);
+    }
+    .btn-square {
+      border-radius: 0;
+      transition: all 0.3s ease;
+    }
+    .btn-square:hover {
+      transform: translateY(-3px);
+    }
+    /* === Cards === */
+    .card {
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+    .card-img-top {
+      height: 250px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    .card:hover .card-img-top {
+      transform: scale(1.1);
+    }
+    /* === Table === */
+    .table {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .table tbody tr:hover {
+      background-color: rgba(212,165,116,0.1);
+      transform: scale(1.02);
+      transition: all 0.2s ease;
+    }
+    /* === About Section === */
+    .about-section {
+      background: linear-gradient(135deg, #fff8f0 0%, #f5f5f5 100%);
+      border-radius: 15px;
+      padding: 2rem;
+      margin: 2rem 0;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+    /* === Animation === */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in-up {
+      animation: fadeInUp 0.8s ease;
+    }
+    /* === Footer === */
+    footer {
+      background-color: #111;
+      color: #ddd;
+      padding: 50px 0 20px;
+    }
+    footer a {
+      color: #ffc107;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+ 
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="sandu.html">TravelVista</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="Ruvee.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="sandu.html">Sri Lanka</a></li>
+        <li class="nav-item"><a class="nav-link" href="Egypt.html">Egypt</a></li>
+        <li class="nav-item"><a class="nav-link" href="Australia.html">Australia</a></li>
+        <li class="nav-item"><a class="nav-link" href="Wagee.html">Maldives</a></li>
+          <li class="nav-item"><a class="nav-link" href="paris.html">paris</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <header class="bg-custom-header text-custom-header text-center py-5">
+    <h1>Egypt Famous Places</h1>
+    <p class="lead">Discover Egypt: A Land of Ancient Wonders and Timeless Beauty</p>
+    <p id="typewriter"></p>
+  </header>
+
+  <div class="container mt-5">
+
+  <div class="container mt-5">
+    <section class="about-section fade-in-up">
+      <h2 class="text-center mb-4 text-warning">About Egypt</h2>
+      <p class="lead text-center mb-4">Land of Pharaohs and Ancient Mysteries</p>
+      <p>
+        Egypt, located in the northeastern corner of Africa, is a country rich in history, culture, and natural beauty. 
+        The Nile River, the longest river in the world, flows through Egypt, providing fertile land that has supported civilizations for thousands of years.
+        Cairo, the capital, is filled with historic landmarks, while cities like Alexandria and Luxor boast ancient wonders. 
+        Egypt’s unique blend of ancient traditions and modern development makes it a truly fascinating destination.
+      </p>
+    </section>
+
+    <div class="row">
+      <div class="col-md-4 mb-4">
+  <div class="card">
+    <a href="Giza.jpg" data-lightbox="egypt-gallery" data-title="The Pyramids of Giza & The Sphinx">
+      <img src="Giza.jpg" class="img-thumbnail m-2" alt="Pyramids" width="390">
+    </a>
+    <div class="card-body">
+      <h5 class="card-title">The Pyramids of Giza & The Sphinx</h5>
+      <p class="card-text">Located near Cairo, the Pyramids of Giza are monumental tombs of ancient Egyptian pharaohs, accompanied by the iconic Great Sphinx.</p>
+      <a href="#" class="btn btn-danger btn-pill">Visits The Pyramids</a>
+    </div>
+  </div>
+  <table class="table table-bordered table-striped table-hover table-dark mt-2">
+    <thead class="table-light">
+        <tr>
+          <th>Feature</th>
+          <th>Value</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>Location</td>
+          <td>Giza, near Cairo</td>
+        </tr>
+        <tr>
+          <td>Period Built</td>
+          <td>Around 2580–2560 BCE (Old Kingdom)</td>
+        </tr>
+        <tr>
+          <td>Main Purpose</td>
+          <td>Tombs for Pharaohs (Khufu, Khafre, Menkaure) and guardian statue (Sphinx)</td>
+        </tr>
+        <tr>
+          <td>Key Structures</td>
+          <td>Great Pyramid, Pyramid of Khafre, Pyramid of Menkaure, Great Sphinx</td>
+        </tr>
+        <tr>
+          <td>Architectural Style</td>
+          <td>Geometric precision, massive limestone blocks</td>
+        </tr>
+        <tr>
+          <td>Cultural Significance</td>
+          <td>Symbol of Egypt’s power and engineering skill</td>
+        </tr>
+        <tr>
+          <td>Tourist Value</td>
+          <td>One of the Seven Wonders of the Ancient World; iconic landmark</td>
+        </tr>
+        <tr>
+          <td>UNESCO Status</td>
+          <td>World Heritage Site (Memphis and its Necropolis)</td>
+        </tr>
+        <tr>
+          <td>Notable Facts</td>
+          <td>Great Pyramid was the tallest man-made structure for 3,800 years</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+
+  <div class="col-md-4 mb-4">
+  <div class="card">
+    <a href="Valley.jpg" data-lightbox="egypt-gallery" data-title="The Valley of the Kings">
+      <img src="Valley.jpg" class="rounded-circle border m-2" alt="Luxor Temple" width="390">
+    </a>
+    <div class="card-body">
+      <h5 class="card-title">The Valley of the Kings</h5>
+      <p class="card-text">Located in Luxor (ancient Thebes), the Valley of the Kings is an ancient burial site for Egyptian pharaohs and nobles, famous for its rock-cut tombs and hieroglyphic decorations.</p>
+      <a href="#" class="btn btn-warning btn-square">Visit The Valley</a>
+    </div>
+  </div>
+  <div class="table-responsive mt-2">
+  <table class="table table-striped table-hover table-bordered">
+      <thead class="table-dark">
+          <tr>
+            <th>Feature</th>
+            <th>Value</th>
+          </tr>
+      </thead>
+      <tbody>
+          <tr>
+            <td>Location</td>
+            <td>Luxor (ancient Thebes)</td>
+          </tr>
+          <tr>
+            <td>Period Built</td>
+            <td>16th–11th century BCE (New Kingdom)</td>
+          </tr>
+          <tr>
+            <td>Main Purpose</td>
+            <td>Burial site for New Kingdom pharaohs and nobles</td>
+          </tr>
+          <tr>
+            <td>Key Structures</td>
+            <td>Rock-cut tombs (e.g., Tutankhamun’s tomb)</td>
+          </tr>
+          <tr>
+            <td>Architectural Style</td>
+            <td>Carved into cliffs, decorated with hieroglyphs</td>
+          </tr>
+          <tr>
+            <td>Cultural Significance</td>
+            <td>Reveals burial practices and beliefs in the afterlife</td>
+          </tr>
+          <tr>
+            <td>Tourist Value</td>
+            <td>Archaeological treasure; rich historical insights</td>
+          </tr>
+          <tr>
+            <td>UNESCO Status</td>
+            <td>Part of Thebes UNESCO World Heritage Site</td>
+          </tr>
+          <tr>
+            <td>Notable Facts</td>
+            <td>Tomb of Tutankhamun discovered in 1922</td>
+          </tr>
+      </tbody>
+  </table>
+</div>
+
+</table>
+</div>
+
+  <div class="col-md-4 mb-4">
+  <div class="card">
+    <a href="Karnak.webp" data-lightbox="egypt-gallery" data-title="Karnak Temple">
+      <img src="Karnak.webp" class="img-fluid rounded m-2" alt="Nile River" width="390">
+    </a>
+    <div class="card-body">
+      <h5 class="card-title">Karnak Temple</h5>
+      <p class="card-text">Located on the east bank of the Nile in Luxor, Karnak Temple is a vast religious complex dedicated to the god Amun-Ra, showcasing ancient Egyptian architectural grandeur.</p>
+      <a href="#" class="btn btn-info btn-lg">Visit The Karnak Temple</a>
+    </div>
+  </div>
+  <table class="table table-light table-bordered table-hover table-sm mt-2">
+    <thead class="table-warning">
+        <tr>
+            <th>Feature</th>
+            <th>Value</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Location</td>
+            <td>Luxor, east bank of the Nile</td>
+        </tr>
+        <tr>
+            <td>Period Built</td>
+            <td>2000 BCE–30 BCE (expanded over time)</td>
+        </tr>
+        <tr>
+            <td>Main Purpose</td>
+            <td>Religious complex dedicated to the god Amun-Ra</td>
+        </tr>
+        <tr>
+            <td>Key Structures</td>
+            <td>Hypostyle Hall, Obelisks, Sanctuaries</td>
+        </tr>
+        <tr>
+            <td>Architectural Style</td>
+            <td>Gigantic columns, detailed carvings, large courtyards</td>
+        </tr>
+        <tr>
+            <td>Cultural Significance</td>
+            <td>Shows religious devotion and temple architecture evolution</td>
+        </tr>
+        <tr>
+            <td>Tourist Value</td>
+            <td>Largest temple complex; awe-inspiring design</td>
+        </tr>
+        <tr>
+            <td>UNESCO Status</td>
+            <td>Part of Thebes UNESCO World Heritage Site</td>
+        </tr>
+        <tr>
+            <td>Notable Facts</td>
+            <td>Aligns with the Karnak–Luxor Avenue of Sphinxes</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+  <!-- Add New Place Section -->
+  <div class="mt-5">
+    <h2 class="text-center mb-4">Add a New Place</h2>
+    <input type="text" id="Location" placeholder="Location" class="form-control mb-2">
+    <input type="text" id="Period_Built" placeholder="Period Built" class="form-control mb-2">
+    <input type="text" id="Main_Purpose" placeholder="Main Purpose" class="form-control mb-2">
+    <input type="text" id="Key_Structures" placeholder="Key Structures" class="form-control mb-2">
+    <input type="text" id="Architectural_Style" placeholder="Architectural Style" class="form-control mb-2">
+    <input type="text" id="Cultural_Significance" placeholder="Cultural Significance" class="form-control mb-2">
+    <input type="text" id="Tourist_Value" placeholder="Tourist Value" class="form-control mb-2">
+    <input type="text" id="UNESCO_Status" placeholder="UNESCO Status" class="form-control mb-2">
+    <input type="text" id="Notable_Facts" placeholder="Notable Facts" class="form-control mb-2">
+    
+    <label class="mt-2">Image URL (optional):</label>
+    <input type="text" id="image_url" placeholder="Paste image URL" class="form-control mb-2">
+
+    <label class="mt-2">Or Choose an Image:</label>
+    <input type="file" id="image_file" accept="image/*" class="form-control mb-3">
+
+    <button id="addPlaceBtn" class="btn btn-success">Add Place</button>
+
+    <div id="placesList" class="row mt-4"></div>
+   
+    
+
+  </div>
+</div>
+
+  <!-- Auto-hide Navbar on Scroll -->
+  <script>
+    $(document).ready(function() {
+      var previousScroll = 0;
+      $(window).scroll(function() {
+        var currentScroll = $(this).scrollTop();
+        if (currentScroll > previousScroll) {
+          $(".navbar").fadeOut();
+        } else {
+          $(".navbar").fadeIn();
+        }
+        previousScroll = currentScroll;
+      });
+
+      // Typewriter Effect
+      var i = 0;
+      var text = "Explore the Wonders of Egypt!";
+      var speed = 100;
+      function typeWriter() {
+        if (i < text.length) {
+          $('#typewriter').append(text.charAt(i));
+          i++;
+          setTimeout(typeWriter, speed);
+        }
+      }
+      typeWriter(); // Start the typewriter effect
+    });
+    
+  </script>
+</body>
+
+ <!-- Footer -->
+  <footer class="mt-5">
+    <div class="container text-center">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h5 class="text-warning">TripTales Egypt</h5>
+          <p>Explore the wonders of Egypt and experience the magic of ancient civilization.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h6 class="text-warning">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#">Pyramids of Giza</a></li>
+            <li><a href="#">Valley of the Kings</a></li>
+            <li><a href="#">Karnak Temple</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h6 class="text-warning">Other Destinations</h6>
+          <ul class="list-unstyled">
+            <li><a href="#">Sri Lanka</a></li>
+            <li><a href="#">Maldives</a></li>
+            <li><a href="#">Paris</a></li>
+            <li><a href="#">Australia</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="text-secondary">
+      <p class="mb-0">&copy; 2024 TripTales. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+ <script>
+  $(document).ready(function() {
+    // === Navbar auto-hide on scroll ===
+    var previousScroll = 0;
+    $(window).scroll(function() {
+      var currentScroll = $(this).scrollTop();
+      if (currentScroll > previousScroll) {
+        $(".navbar").fadeOut();
+      } else {
+        $(".navbar").fadeIn();
+      }
+      previousScroll = currentScroll;
+    });
+    
+    //DOM Attribute Modifications
+    
+    //Change the alt text of all images
+    $('img').each(function() {
+      $(this).attr('alt', 'Egypt Travel Image');
+    });
+
+    //Update all buttons to have a data-tour attribute
+    $('a.btn').attr('data-tour', 'egypt');
+
+    //Add a title to each card
+    $('.card').each(function(index) {
+      $(this).attr('title', 'Click to learn more about this place');
+    });
+
+    //Change href of footer links dynamically
+    $('footer a').each(function() {
+      var originalText = $(this).text().trim();
+      $(this).attr('href', '#'+originalText.replace(/\s+/g, '-').toLowerCase());
+    });
+
+    //Add a class to tables for highlighting
+    $('table').addClass('table-highlight');
+  });
+</script>
+
+<style>
+  /* Highlighted table style */
+  .table-highlight tbody tr:hover {
+    background-color: rgba(255, 193, 7, 0.2); /* Light yellow */
+  }
+</style>
+
+<script>
+$(document).ready(function() {
+
+  // === ADD NEW PLACE BUTTON CLICK ===
+  $("#addPlaceBtn").click(function() {
+    // Collect data from input fields
+    const newPlace = {
+      Location: $("#Location").val(),
+      Period_Built: $("#Period_Built").val(),
+      Main_Purpose: $("#Main_Purpose").val(),
+      Key_Structures: $("#Key_Structures").val(),
+      Architectural_Style: $("#Architectural_Style").val(),
+      Cultural_Significance: $("#Cultural_Significance").val(),
+      Tourist_Value: $("#Tourist_Value").val(),
+      UNESCO_Status: $("#UNESCO_Status").val(),
+      Notable_Facts: $("#Notable_Facts").val(),
+      attractions: [],
+      image: $("#image_url").val()
+    };
+
+    // Validation
+    if (!newPlace.Location || !newPlace.Period_Built || !newPlace.Main_Purpose) {
+      alert("Please fill in at least Location, Period Built, and Main Purpose!");
+      return;
+    }
+
+    
+  });
+
+});
+</script>
+<script>
+$(document).ready(function() {
+
+  // "Add Place" button click
+  $("#addPlaceBtn").click(function() {
+
+   
+    const newPlace = {
+      Location: $("#Location").val(),
+      Period_Built: $("#Period_Built").val(),
+      Main_Purpose: $("#Main_Purpose").val(),
+      Key_Structures: $("#Key_Structures").val(),
+      Architectural_Style: $("#Architectural_Style").val(),
+      Cultural_Significance: $("#Cultural_Significance").val(),
+      Tourist_Value: $("#Tourist_Value").val(),
+      UNESCO_Status: $("#UNESCO_Status").val(),
+      Notable_Facts: $("#Notable_Facts").val(),
+      attractions: [],
+      image: $("#image_url").val() || "images/default.jpg"
+    };
+
+    if (!newPlace.Location || !newPlace.Period_Built || !newPlace.Main_Purpose) {
+      alert("Please fill Location, Period Built, Main Purpose!");
+      return;
+    }
+
+    $.ajax({
+      url: "Egypt_places.php",
+      type: "POST",
+      data: JSON.stringify(newPlace),
+      contentType: "application/json",
+      success: function(response) {
+        if (response.success) {
+          alert("✅ New place added successfully!");
+          
+     
+          const p = response.place;
+          const card = `
+            <div class="col-md-4 mb-4">
+              <div class="card">
+                <img src="${p.image}" class="card-img-top" alt="${p.Location}">
+                <div class="card-body">
+                  <h5 class="card-title">${p.Location}</h5>
+                  <p><b>Main purpose:</b> ${p.Main_Purpose}</p>
+                  <p><b>Period Built:</b> ${p.Period_Built}</p>
+                  <p><b>UNESCO Status:</b> ${p.UNESCO_Status}</p>
+                </div>
+              </div>
+            </div>`;
+          
+          $("#placesList").append(card);
+
+        
+          $("#Location, #Period_Built, #Main_Purpose, #Key_Structures, #Architectural_Style, #Cultural_Significance, #Tourist_Value, #UNESCO_Status, #Notable_Facts, #image_url").val("");
+        } else {
+          alert("⚠️ Error: " + (response.error || "Unknown Error"));
+        }
+      },
+      error: function(xhr, status, error) {
+        alert("❌ Server error: " + error);
+        console.log(xhr.responseText);
+      }
+    });
+  });
+
+});
+</script>
+
+
+
+</html>

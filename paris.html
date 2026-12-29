@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paris Famous Places</title>
+ <link rel="icon" type="image/png" href="icon.png">
+<link rel="icon" type="images/png" href="icon.png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body { font-family: Arial, sans-serif; }
+.bg-custom-header { background: linear-gradient(135deg, #ff6b6b 0%, #4ecdc4 100%); color: white; text-align: center; padding: 50px 0; }
+.place-card { transition: all 0.3s ease; cursor: pointer; margin-bottom: 20px; }
+.place-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+.table-mini { font-size: 0.8rem; width: 100%; border-collapse: collapse; color: white; }
+.table-mini th, .table-mini td { padding: 0.3rem; text-align: center; border: 1px solid #ddd; color: white; }
+.table-mini thead { background-color: #4ecdc4; color: white; }
+.modal-img { width: 100%; }
+</style>
+</head>
+<body>
+
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="sandu.html">TravelVista</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="Ruvee.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="sandu.html">Sri Lanka</a></li>
+        <li class="nav-item"><a class="nav-link" href="Egypt.html">Egypt</a></li>
+        <li class="nav-item"><a class="nav-link" href="Australia.html">Australia</a></li>
+        <li class="nav-item"><a class="nav-link" href="Wagee.html">Maldives</a></li>
+        <li class="nav-item"><a class="nav-link" href="paris.html">paris</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<header class="bg-custom-header" id="headerTitle">
+<h1>Paris Famous Places</h1>
+<p>Paris: The City of Light and Timeless Beauty.</p>
+</header>
+
+<div class="container mt-5">
+
+
+<!------------ SEARCH SECTION ------------>
+<h3>🔍 Search Place by ID</h3>
+<input type="number" id="recordId" class="form-control w-25" placeholder="Enter Place ID">
+<button id="getRecord" class="btn btn-primary mt-2">Get Place Details</button>
+
+<div id="result" class="mt-3 p-3 border bg-light"></div>
+
+<hr>
+
+<!------------ ADD SECTION ------------>
+<h3>➕ Add New Place</h3>
+
+<form id="addForm">
+  <input type="number" name="id" class="form-control mb-2" placeholder="Place ID" required>
+  <input type="text" name="name" class="form-control mb-2" placeholder="Place Name" required>
+  <input type="text" name="location" class="form-control mb-2" placeholder="Location" required>
+  <input type="number" name="year" class="form-control mb-2" placeholder="Year Built" required>
+  <input type="text" name="description" class="form-control mb-2" placeholder="Description" required>
+  <input type="text" name="ticketPrice" class="form-control mb-2" placeholder="Ticket Price" required>
+
+  <button type="submit" class="btn btn-success">Add Place</button>
+</form>
+
+<div id="status" class="mt-3"></div>
+
+</div>
+<!-- About Section -->
+<section id="description" class="mb-5">
+<h2>About Paris</h2>
+<p class="intro">Paris is a city full of art, culture, history, and romance.</p>
+<button id="toggleDesc" class="btn btn-primary mb-2">Toggle Description</button>
+<button id="addFact" class="btn btn-success mb-2">Add Fact</button>
+<button id="changeBg" class="btn btn-warning mb-2">Change Background</button>
+<button id="changeTitle" class="btn btn-info mb-2">Change Header Title</button>
+</section>
+
+<!-- Landmark Cards -->
+<div class="row">
+  <!-- Eiffel Tower -->
+  <div class="col-md-4 place-card">
+    <div class="card">
+      <img src="Eiffel Tower.jpg" class="card-img-top main-img" alt="Eiffel Tower">
+      <div class="card-body">
+        <h5 class="card-title">Eiffel Tower</h5>
+        <p class="card-text">A masterpiece of iron and engineering.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Louvre Museum -->
+  <div class="col-md-4 place-card">
+    <div class="card">
+      <img src="Louvre Museum.jpg" class="card-img-top main-img" alt="Louvre Museum">
+      <div class="card-body">
+        <h5 class="card-title">Louvre Museum</h5>
+        <p class="card-text">Houses the Mona Lisa and thousands of other artworks.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notre-Dame Cathedral -->
+  <div class="col-md-4 place-card">
+    <div class="card">
+      <img src="Notre-Dame Cathedral.jpg" class="card-img-top main-img" alt="Notre-Dame Cathedral">
+      <div class="card-body">
+        <h5 class="card-title">Notre-Dame Cathedral</h5>
+        <p class="card-text">A Gothic marvel standing on the Île de la Cité.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer Mini Table -->
+<footer class="bg-dark text-light mt-5 py-4">
+<div class="container">
+  <h5 class="text-center text-warning mb-3">Paris Quick Facts</h5>
+  <div class="table-responsive">
+    <table class="table table-bordered table-mini">
+      <thead>
+        <tr>
+          <th>Landmark</th>
+          <th>Location</th>
+          <th>Year Built</th>
+          <th>Fun Fact</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Eiffel Tower</td><td>Champ de Mars</td><td>1889</td><td>Constructed for World's Fair</td></tr>
+        <tr><td>Louvre Museum</td><td>1st arrondissement</td><td>1793</td><td>Houses Mona Lisa</td></tr>
+        <tr><td>Notre-Dame</td><td>Île de la Cité</td><td>1163</td><td>Famous Gothic architecture</td></tr>
+        <tr><td>Sacre-Coeur</td><td>Montmartre</td><td>1914</td><td>Iconic white basilica</td></tr>
+        <tr><td>Arc de Triomphe</td><td>Place Charles de Gaulle</td><td>1836</td><td>Honors those who fought for France</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</footer>
+
+<!-- Image Modal -->
+<div class="modal fade" id="imageModal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+  <div class="modal-content">
+    <div class="modal-body">
+      <img id="modalImg" class="modal-img" src="" alt="">
+    </div>
+  </div>
+</div>
+</div>
+
+<!--  Footer -->
+    <footer class="bg-dark text-light mt-5 py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <h5 class="text-warning">TravelVista</h5>
+            <p>Your gateway to extraordinary adventures around the world. Discover, explore, and create unforgettable memories.</p>
+            <div class="social-links">
+              <a href="#" class="text-light me-3"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="text-light"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="col-md-2 mb-4">
+            <h6 class="text-warning">Destinations</h6>
+            <ul class="list-unstyled">
+              <li><a href="Sandu.html" class="text-light text-decoration-none">Sri Lanka</a></li>
+              <li><a href="wagee.html" class="text-light text-decoration-none">Maldives</a></li>
+              <li><a href="rashmi.html" class="text-light text-decoration-none">Paris</a></li>
+              <li><a href="aloka.html" class="text-light text-decoration-none">Egypt</a></li>
+              <li><a href="sheini.html" class="text-light text-decoration-none">Australia</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-4">
+            <h6 class="text-warning">Quick Links</h6>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-light text-decoration-none">About Us</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Travel Guides</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Blog</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 mb-4">
+            <h6 class="text-warning">Contact Info</h6>
+            <p class="mb-1"><i class="fas fa-envelope me-2"></i>info@travelvista.com</p>
+            <p class="mb-1"><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+            <p><i class="fas fa-map-marker-alt me-2"></i>123 Travel Street, Adventure City</p>
+          </div>
+        </div>
+        <hr class="my-4">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="mb-0">&copy; 2024 TravelVista. All rights reserved.</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+            <a href="#" class="text-light text-decoration-none">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  // Toggle Description
+  document.getElementById("toggleDesc").addEventListener("click", function() {
+    const desc = document.getElementById("description");
+    desc.style.display = desc.style.display === "none" ? "block" : "none";
+  });
+
+  // Add Fact
+  document.getElementById("addFact").addEventListener("click", function() {
+    const p = document.createElement("p");
+    p.textContent = "Paris has many charming street cafes!";
+    document.querySelector(".intro").appendChild(p);
+  });
+
+  // Change Background
+  document.getElementById("changeBg").addEventListener("click", function() {
+    document.body.style.backgroundColor = "#fffacd";
+  });
+
+  // Change Header Title
+  document.getElementById("changeTitle").addEventListener("click", function() {
+    document.getElementById("headerTitle").querySelector("h1").textContent = "Famous Places in Paris";
+  });
+
+  // Simple Image Popup
+  document.querySelectorAll(".main-img").forEach(img => {
+    img.addEventListener("click", function() {
+      const modal = new bootstrap.Modal(document.getElementById('imageModal'));
+      document.getElementById("modalImg").src = this.src;
+      modal.show();
+    });
+  });
+});
+</script>
+<script>
+// ✅ Get Record by ID
+document.getElementById("getRecord").addEventListener("click", function () {
+  let id = document.getElementById("recordId").value;
+
+  fetch("getPlaces.php?id=" + id)
+    .then(res => res.json())
+    .then(data => {
+      if(data.message){
+        document.getElementById("result").innerHTML = "<b style='color:red;'>Record Not Found</b>";
+      } else {
+        document.getElementById("result").innerHTML = `
+          <h4>${data.name}</h4>
+          <p><strong>Location:</strong> ${data.location}</p>
+          <p><strong>Year Built:</strong> ${data.year}</p>
+          <p><strong>Ticket Price:</strong> ${data.ticketPrice}</p>
+          <p>${data.description}</p>
+        `;
+      }
+    });
+});
+
+// ✅ Add New Record
+document.getElementById("addForm").addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  let formData = new FormData(this);
+
+  fetch("addPlace.php", {
+    method: "POST",
+    body: formData
+  })
+  .then(res => res.text())
+  .then(msg => {
+    document.getElementById("status").innerHTML = "<b class='text-success'>" + msg + "</b>";
+    this.reset();
+  });
+});
+</script>
+
+</body>
+</html>

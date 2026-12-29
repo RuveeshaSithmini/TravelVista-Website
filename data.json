@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "country": "Sri Lanka",
+    "description": "Golden beaches, lush tea hills, ancient temples, and warm smiles everywhere.",
+    "feedback": "A tropical paradise with rich culture and kind people.",
+    "cost": "650",
+    "picture": "images/srilanka.jpg"
+  },
+  {
+    "id": 2,
+    "country": "Maldives",
+    "description": "Crystal-clear waters, coral reefs, and luxury resorts floating over the ocean.",
+    "feedback": "Perfect destination for a romantic and peaceful getaway.",
+    "cost": "1100",
+    "picture": "images/maldives.jpg"
+  },
+  {
+    "id": 3,
+    "country": "Paris",
+    "description": "The city of love — Eiffel Tower, art, fashion, and beautiful cafés.",
+    "feedback": "Every street feels like a piece of art and romance.",
+    "cost": "950",
+    "picture": "images/paris.jpg"
+  },
+  {
+    "id": 4,
+    "country": "Egypt",
+    "description": "Home to the Great Pyramids, the Sphinx, and ancient wonders along the Nile.",
+    "feedback": "A perfect mix of history, adventure, and desert beauty.",
+    "cost": "900",
+    "picture": "images/egypt.jpg"
+  },
+  {
+    "id": 5,
+    "country": "Australia",
+    "description": "Beautiful beaches, unique wildlife, and vibrant cities like Sydney and Melbourne.",
+    "feedback": "An exciting land full of natural wonders and friendly locals.",
+    "cost": "1400",
+    "picture": "images/australia.jpg"
+  },
+  {
+    "id": 6,
+    "country": "Japan",
+    "description": "From Tokyo’s lights to Kyoto’s temples — tradition meets technology.",
+    "feedback": "Clean, polite, and full of fascinating culture and food.",
+    "cost": "1200",
+    "picture": "images/japan.jpg"
+  },
+  {
+    "id": 7,
+    "country": "Italy",
+    "description": "Delicious food, historic cities, and breathtaking countryside scenery.",
+    "feedback": "A feast for your eyes and your taste buds.",
+    "cost": "850",
+    "picture": "images/italy.jpg"
+  },
+  {
+    "id": 8,
+    "country": "Thailand",
+    "description": "Temples, tropical islands, and world-famous street food adventures.",
+    "feedback": "A budget-friendly destination full of color and culture.",
+    "cost": "700",
+    "picture": "images/thailand.jpg"
+  }
+]

@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Lanka - The Wonder of Asia</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f4f9f4;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .btn-pill {
+      border-radius: 50px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .btn-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    .btn-square {
+      border-radius: 0;
+      transition: all 0.3s ease;
+    }
+    .btn-square:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    .navbar {
+      background-color: #145a32 !important;
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+    }
+    .nav-link:hover {
+      color: #f4d03f !important;
+    }
+
+    header {
+      background: url('image/sri lanka.webp') no-repeat center center/cover;
+      padding: 150px 0;
+      text-align: center;
+      color: white;
+      background-blend-mode: overlay;
+      background-color: rgba(0, 0, 0, 0.4);
+    }
+
+    .btn-round { border-radius: 50px; }
+    .img-rounded { border-radius: 15px; }
+    .img-border { border: 4px solid #27ae60; }
+    .img-circle {
+      border-radius: 50%;
+      border: 3px solid #1e8449;
+      width: 250px; height: 250px;
+      object-fit: cover;
+    }
+
+    .table-striped-green tbody tr:nth-of-type(odd) {
+      background-color: #eafaf1;
+    }
+    .table-hover tbody tr:hover {
+      background-color: #d4efdf;
+    }
+
+    footer {
+      background-color: #145a32;
+      color: white;
+      padding: 25px 0;
+      text-align: center;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="sandu.html">TravelVista</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        
+        <li class="nav-item"><a class="nav-link active" href="sandu.html">Sri Lanka</a></li>
+        <li class="nav-item"><a class="nav-link" href="Egypt.html">Egypt</a></li>
+        <li class="nav-item"><a class="nav-link" href="Australia.html">Australia</a></li>
+        <li class="nav-item"><a class="nav-link" href="Wagee.html">Maldives</a></li>
+        <li class="nav-item"><a class="nav-link" href="paris.html">paris</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Ruvee.html">Home</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1 id="main-title" class="display-4 fw-bold">Welcome to Sri Lanka</h1>
+      <p class="lead">The Pearl of the Indian Ocean</p>
+      <button id="changeTitle" class="btn btn-primary">Change Title</button>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="container text-center my-5 about-section">
+    <h2 class="text-success mb-4">About Sri Lanka</h2>
+    <p class="lead">Sri Lanka is an island nation located in the Indian Ocean, just off the southeastern coast of India. Despite its modest size—slightly larger than the state of West Virginia—Sri Lanka has a population of about 20 million people, almost equal to the population of Texas. The island is rich in natural resources, and has a diverse economy based on agriculture, mining, fishing, manufacturing, and tourism. On becoming an independent nation in 1948 Sri Lanka (formerly called Ceylon) seemed to be headed for a future as a stable and prosperous democracy. Since the 1970s, however, the country has been torn by violent struggles between the two main ethnic groups, Sinhalese and Tamils, that make up its population. Sri Lanka suffered severe damage and loss of life from the tsunami of 2004; what effect that disaster will have on the country’s political future remains to be seen.</p>
+  </section>
+
+  <!-- Image Grid -->
+  <section class="container my-5">
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <img src="image/sigiriya.jpg" class="img-fluid img-rounded" alt="Sigiriya Rock">
+        <h4 class="mt-3 text-success">Sigiriya</h4>
+        <p>Sigiriya or Sinhagiri is an ancient rock fortress located in the northern Matale District near the town of Dambulla in the Central Province, Sri Lanka. It is a site of historical and archaeological significance that is dominated by a massive column of granite approximately 180 m high</p>
+        <a href="#" class="btn btn-danger btn-pill" style="background-color: #225d25; border-color: #f3701e">Explore Sigiriya</a>
+      </div>
+      <div class="col-md-4 mb-4">
+        <img src="image/kandy.jpg" class="img-fluid img-border" alt="Temple of the Tooth">
+        <h4 class="mt-3 text-success">Temple of the Tooth</h4>
+        <p>Sri Dalada Maligawa (Sinhala: ශ්‍රී දළදා මාළිගාව) or The Temple of the Sacred Tooth Relic is a Buddhist temple in the city of Kandy, Sri Lanka. It is located in the royal palace complex which houses the Relic of the tooth of Buddha. Since ancient times, the relic has played an important role in local politics because it is believed that whoever holds the relic holds the governance of the country.</p>
+        <a href="#" class="btn btn-warning btn-square" style="background-color: #f31ed3; border-color: #f3701e">Visit the Temple</a>
+      </div>
+      <div class="col-md-4 mb-4">
+        <img src="image/galle.jpg" class="img-fluid img-circle" alt="Galle Fort">
+        <h4 class="mt-3 text-success">Galle Fort</h4>
+        <p>Galle is located in the south of Sri Lanka. A journey to the past sees the remnants of a Dutch past at a World Heritage Site. Galle has been the emporium of foreign trade since the dawn of commerce. </p>
+        <a href="#" class="btn btn-info btn-lg" style="background-color: #f3701e; border-color: #f3701e">Discover Galle</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Table Section -->
+  <section class="container my-5">
+    <h3 class="text-center text-success mb-4">Popular Tourist Spots</h3>
+    <table class="table table-bordered table-striped-green text-center">
+      <thead class="table-success">
+        <tr><th>Place</th><th>Province</th><th>Famous For</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Sigiriya</td><td>Central</td><td>Ancient Fortress</td></tr>
+        <tr><td>Kandy</td><td>Central</td><td>Temple of the Tooth</td></tr>
+        <tr><td>Galle</td><td>Southern</td><td>Historic Fort</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- JSON + AJAX Section -->
+<section class="container my-5">
+  <h3 class="text-success text-center mb-3">Manage Places </h3>
+
+  <div class="row mb-4">
+    <div class="col-md-6">
+      <button id="loadAll" class="btn btn-success w-100">Load All Records</button>
+    </div>
+    <div class="col-md-6">
+      <input type="number" id="recordId" class="form-control mb-2" placeholder="Enter Record ID (1–5)">
+      <button id="loadOne" class="btn btn-primary w-100">Load One Record</button>
+    </div>
+  </div>
+
+  <div id="output" class="border rounded p-3 bg-light"></div>
+
+  <hr>
+
+  <h4 class="text-success">Add New Record</h4>
+  <form id="addForm">
+    <input type="text" name="name" class="form-control mb-2" placeholder="Name" required>
+    <input type="text" name="province" class="form-control mb-2" placeholder="Province" required>
+    <input type="text" name="famous_for" class="form-control mb-2" placeholder="Famous For" required>
+    <input type="text" name="image" class="form-control mb-2" placeholder="Image Path (e.g. image/new.jpg)" required>
+    <textarea name="description" class="form-control mb-2" placeholder="Description" required></textarea>
+    <button type="submit" class="btn btn-warning w-100">Add Record</button>
+  </form>
+</section>
+
+  
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Sri Lanka Tourism. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- jQuery + Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <script>
+  $(document).ready(function() {
+
+    /* DOM Traversal */
+    $(".navbar").find(".nav-link:first").css("border-bottom", "2px solid yellow");
+    $(".row").children(".col-md-4").eq(1).css("background-color", "#eafaf1");
+    $("footer").prev("section").css("border-top", "3px solid #27ae60");
+
+    /* DOM Modification */
+    $("#changeTitle").click(function() {
+      $("#main-title").text("Discover Sri Lanka"); 
+      $(".about-section").append("<p class='text-muted'>See beautiful places in Sri Lanka!</p>");
+    });
+
+    /* Remove last paragraph on double click */
+    $(".about-section").dblclick(function() { 
+      $(this).find("p:last").remove(); 
+    });
+
+    /* Attribute Modification */
+    $("img").attr("alt", "Beautiful Sri Lankan Landmark");
+    $(".btn-info").attr("title", "Double click to explore!");
+
+    /* Navbar hover */
+    $(".navbar").hover(
+        function() { $(this).css("background-color", "#145a32"); },
+        function() { $(this).css("background-color", "#212529"); }
+    );
+
+    /* CSS Manipulation */
+    $("header h1").css("color", "#f4d03f");
+    $(".table").css("border-color", "#1e8449");
+    $(".nav-link").hover(
+      function() { $(this).css("color", "#f39c12"); },
+      function() { $(this).css("color", "white"); }
+    );
+
+    /* jQuery Effects */
+    $("header h1").hide().fadeIn(2000);
+    $(".about-section").hide().slideDown(1500);
+    $(".btn-warning").click(function() { $(".about-section").fadeToggle(); });
+
+    /* HTML Events */
+    $(".nav-link").click(function() { alert("You clicked: " + $(this).text()); });
+    $(".img-fluid").mouseenter(function() { $(this).css("opacity", "0.7"); })
+                   .mouseleave(function() { $(this).css("opacity", "1"); });
+    $(".btn-info").dblclick(function() { $(this).text("Clicked Twice!"); });
+
+  });
+
+
+    $(document).ready(function(){
+
+  // Load All Records
+  $("#loadAll").click(function() {
+    $.get("Sandu.get.php", function(data) {
+      let html = "<h5>All Records</h5><ul>";
+      data.forEach(function(item) {
+        html += `<li><b>${item.name}</b> - ${item.province} - ${item.famous_for}</li>`;
+      });
+      html += "</ul>";
+      $("#output").html(html);
+    });
+  });
+
+
+
+  // Load One Record
+  $("#loadOne").click(function() {
+    const id = $("#recordId").val();
+    if (!id) return alert("Please enter an ID!");
+    $.get("Sandu.get.php", { id: id }, function(data) {
+      if (data.error) {
+        $("#output").html(`<p class='text-danger'>${data.error}</p>`);
+      } else {
+        $("#output").html(`
+          <h5>${data.name}</h5>
+          <p><b>Province:</b> ${data.province}</p>
+          <p><b>Famous For:</b> ${data.famous_for}</p>
+          <p>${data.description}</p>
+          <img src='${data.image}' width='250' class='img-rounded'>
+        `);
+      }
+    });
+  });
+
+  // Add New Record
+  $("#addForm").submit(function(e) {
+    e.preventDefault();
+    $.post("Sandu.add.php", $(this).serialize(), function(response) {
+      if (response.success) {
+        alert(response.message);
+        $("#addForm")[0].reset();
+      }
+
+  //New Record alert 
+
+$("#addForm").submit(function(e){
+    e.preventDefault();
+
+    $.post("Sandu.get.php", $(this).serialize(), function(res){
+        if(res.success){
+            alert("✅ Add new record Successfully");
+            $("#output").html("<p style='color:green;'>"+res.message+"</p>");
+            $("#addForm")[0].reset();
+        } else {
+            alert("❌ " + res.error);
+        }
+    }, "json");
+});
+    });
+  });
+
+    });
+</script>
+
+</body>
+</html>

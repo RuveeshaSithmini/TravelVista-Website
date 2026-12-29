@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "name": "Bondi Beach",
+    "location": "Sydney, New South Wales",
+    "description": "A world-famous beach known for surfing, golden sand and coastal walks.",
+    "image": "images/Bondi.jpg",
+    "rating": 4.7,
+    "category": "Beach",
+    "best_time": "Dec - Feb",
+    "opened": "Natural landmark",
+    "features": ["Surfing","Coastal walk","Lifesavers"],
+    "added_on": "2025-10-01"
+  },
+  {
+    "id": 2,
+    "name": "Blue Mountains",
+    "location": "New South Wales",
+    "description": "A UNESCO site noted for dramatic cliffs, eucalyptus forests and waterfalls.",
+    "image": "images/BlueMountains.jpg",
+    "rating": 4.9,
+    "category": "Nature",
+    "best_time": "All year",
+    "opened": "Natural site",
+    "features": ["Scenic lookouts","Hiking","Aboriginal sites"],
+    "added_on": "2025-10-02"
+  }
+]

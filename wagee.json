@@ -1,0 +1,33 @@
+
+[
+    {
+      "id": 1,
+      "name": "Malé City",
+      "description": "Capital city of Maldives with vibrant streets and colorful buildings.",
+      "location": "North Malé Atoll",
+      "known_for": "Capital, mosques, markets",
+      "best_time": "November to April",
+      "attractions": ["Grand Friday Mosque", "Fish Market", "Sultan Park"],
+      "image": "images/malecity.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Vaadhoo Island",
+      "description": "Famous for its bioluminescent beaches that glow at night.",
+      "location": "Raa Atoll",
+      "known_for": "Bioluminescent beaches",
+      "best_time": "June to October",
+      "attractions": ["Glowing Beach", "Coral Reefs", "Local Villages"],
+      "image": "images/vadhoo_island.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Banana Reef",
+      "description": "One of the most famous dive sites with vibrant coral formations.",
+      "location": "North Malé Atoll",
+      "known_for": "Diving, snorkeling",
+      "best_time": "January to April",
+      "attractions": ["Coral Gardens", "Marine Life", "Underwater Caves"],
+      "image": "images/bananareef.jpg"
+    }
+  ]
